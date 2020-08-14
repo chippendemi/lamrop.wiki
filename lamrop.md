@@ -25,7 +25,19 @@
     if followed by 'i', it takes in integer input.
     if followed by 'c', the array pointer int transfers its value to the input string for a moment. if the int fits, it will get the nth (where n is the array pointer int value, and note n can be 0) character in the string and assign it to s.
     ```
+- `n` compares the number pointed to in the array with the stored variable.
+    ```
+    comparisons:
+        nl - greater than or equal to
+        ng - less than or equal to
+        ne - not equal to
+        ee - equal to
+        ll - less than
+        gg - greater than
+    if these comparisons turn out to be true it will process the code inside the 'n' and ':'. if false it will skip the code.
+    example code: ppiiaiiraslnllr+ol:nggs+o: [input two numbers and it will output the one with larger value.]
+    ```
 ----
-current lamrop version: 1.0.7
+current lamrop version: 1.0.13
 ----
 [click me to go to the lamrop editor website.](https://chippendemi.github.io/lamrop/)
