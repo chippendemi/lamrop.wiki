@@ -37,7 +37,9 @@
     if these comparisons turn out to be true it will process the code inside the 'n' and ':'. if false it will skip the code.
     example code: ppiiaiiraslnllr+ol:nggs+o: [input two numbers and it will output the one with larger value.]
     ```
+- `x` multiplies s to the number pointed to in the array.
+- `d` divides the number pointed to by s, except if followed by 'd' which it will instead get the modulus (mod), then assign the result to the number pointed to.
 ----
-current lamrop version: 1.0.13
+current lamrop version: 1.0.15
 ----
 [click me to go to the lamrop editor website.](https://chippendemi.github.io/lamrop/)
